@@ -1,0 +1,12 @@
+-- Ejercicio Práctico 4: Suma total de ventas
+--
+-- Calcula la suma de todos los campos Total de la tabla Invoice.
+-- El resultado debe ser una sola fila que contenga el total de ingresos.
+--
+-- Tabla disponible       : Invoice
+-- Función de agregación  : SUM(Total)
+-- Alias del resultado    : ingresos_totales
+--
+-- El valor esperado es 2328.6
+--
+-- TODO: Escriba su consulta SQL aqui

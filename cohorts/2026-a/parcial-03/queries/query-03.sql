@@ -1,0 +1,13 @@
+-- Ejercicio Práctico 3: Top 10 pistas más largas
+--
+-- Obtén las 10 pistas con mayor duración (medida en milisegundos).
+-- Muestra el nombre de la pista y su duración.
+--
+-- Tabla disponible : Track
+-- Columnas requeridas: Name, Milliseconds
+-- Orden requerido   : Milliseconds de mayor a menor (DESC)
+-- Límite            : 10 resultados
+--
+-- La primera pista del resultado debe ser 'Occupation / Precipice' con 5286953 ms.
+--
+-- TODO: Escriba su consulta SQL aqui

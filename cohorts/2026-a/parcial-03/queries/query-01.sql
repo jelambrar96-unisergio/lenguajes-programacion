@@ -1,0 +1,11 @@
+-- Ejercicio Práctico 1: Listar todos los clientes
+--
+-- Obtén el nombre, apellido y correo de todos los clientes
+-- registrados en la base de datos Chinook.
+--
+-- Tabla disponible : Customer
+-- Columnas requeridas: FirstName, LastName, Email
+--
+-- El resultado debe tener exactamente 3 columnas y 59 filas.
+--
+-- TODO: Escriba su consulta SQL aqui

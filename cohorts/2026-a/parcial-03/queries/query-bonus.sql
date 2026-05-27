@@ -1,0 +1,14 @@
+-- Ejercicio Bonus: Pistas con nombre de álbum  (+0.5 puntos)
+--
+-- Muestra el nombre de cada pista junto con el título del álbum
+-- al que pertenece. Ordena los resultados por título de álbum.
+--
+-- Tablas disponibles  : Track (alias t), Album (alias a)
+-- Columnas requeridas : t.Name AS pista,  a.Title AS album
+-- Condición de unión  : t.AlbumId = a.AlbumId
+-- Tipo de unión       : INNER JOIN
+-- Orden               : a.Title ASC
+--
+-- El resultado debe tener 3503 filas con columnas 'pista' y 'album'.
+--
+-- TODO: Escriba su consulta SQL aqui

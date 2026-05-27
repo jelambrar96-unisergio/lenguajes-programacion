@@ -1,0 +1,12 @@
+-- Ejercicio Práctico 2: Facturas mayores a $10
+--
+-- Consulta todas las facturas cuyo total supere los $10 dólares.
+-- Muestra el identificador, la fecha, el país de facturación y el total.
+--
+-- Tabla disponible : Invoice
+-- Columnas requeridas: InvoiceId, InvoiceDate, BillingCountry, Total
+-- Condición de filtro: Total > 10
+--
+-- El resultado debe contener 64 filas, todas con Total > 10.
+--
+-- TODO: Escriba su consulta SQL aqui
